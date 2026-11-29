@@ -1022,13 +1022,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim",
   "alert": "Menjelang penutupan weekly (Senin 00:00 UTC).",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "a9dfb1a6ad82f956",
   "fwd": 1,
   "seq": 29,
   "prev": "0cfb52664da30e9ad5ab",
-  "h": "26bfd52a42b4201b10d0"
+  "h": "26bfd52a42b4201b10d0",
+  "tx": 1795917478059,
+  "bm": {
+   "e": 0.00000344,
+   "h": "kedaluwarsa",
+   "R": 0.101,
+   "tx": 1795917478059
+  },
+  "bi": {
+   "e": 0.00000344,
+   "h": "kedaluwarsa",
+   "R": -0.101,
+   "tx": 1795917478059
+  }
  },
  {
   "id": "2026-11-24|Aturan Eliz|LINK",
