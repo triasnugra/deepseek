@@ -1238,13 +1238,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, deviasi bawah lalu recovery, sweep Monday Low lalu reclaim",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "a9dfb1a6ad82f956",
   "fwd": 1,
   "seq": 35,
   "prev": "eb95c1322c3b6e0baccb",
-  "h": "71dc7893d932066ef6cc"
+  "h": "71dc7893d932066ef6cc",
+  "tx": 1796264620081,
+  "bm": {
+   "e": 0.9584,
+   "h": "kedaluwarsa",
+   "R": -0.326,
+   "tx": 1796264620081
+  },
+  "bi": {
+   "e": 0.9584,
+   "h": "kedaluwarsa",
+   "R": 0.326,
+   "tx": 1796264620081
+  }
  },
  {
   "id": "2026-11-27|Aturan Eliz|XRP",
