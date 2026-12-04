@@ -1274,13 +1274,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "kedaluwarsa",
+  "R": -0.81,
   "engine": "a9dfb1a6ad82f956",
   "fwd": 1,
   "seq": 36,
   "prev": "71dc7893d932066ef6cc",
-  "h": "d38cf9c7e779fca0b972"
+  "h": "d38cf9c7e779fca0b972",
+  "tx": 1796353778526,
+  "bm": {
+   "e": 0.9662,
+   "h": "kedaluwarsa",
+   "R": -1.549,
+   "tx": 1796353778526
+  },
+  "bi": {
+   "e": 0.9662,
+   "h": "kedaluwarsa",
+   "R": 1.549,
+   "tx": 1796353778526
+  }
  },
  {
   "id": "2026-11-28|Aturan Eliz|BTC",
