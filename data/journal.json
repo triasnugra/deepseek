@@ -1490,13 +1490,26 @@
   "keyakinan": "",
   "alasan": "breakdown ber-close, retest",
   "alert": "FOMC hari ini atau besok: berita memicu noise. Eliz tetap hanya trading bila ada trigger jelas.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "kedaluwarsa",
+  "R": 0.34,
   "engine": "a9dfb1a6ad82f956",
   "fwd": 1,
   "seq": 42,
   "prev": "149f705bc8ff6458ef29",
-  "h": "9173ad467ecc772a1bc7"
+  "h": "9173ad467ecc772a1bc7",
+  "tx": 1797395826999,
+  "bm": {
+   "e": 5.645,
+   "h": "kedaluwarsa",
+   "R": 0.093,
+   "tx": 1797395826999
+  },
+  "bi": {
+   "e": 5.645,
+   "h": "kedaluwarsa",
+   "R": -0.093,
+   "tx": 1797395826999
+  }
  },
  {
   "id": "2026-12-09|Aturan Eliz|AAVE",
@@ -1513,12 +1526,48 @@
   "keyakinan": "",
   "alasan": "Wolf: breakout trendline gagal",
   "alert": "FOMC hari ini atau besok: berita memicu noise. Eliz tetap hanya trading bila ada trigger jelas.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "kedaluwarsa",
+  "R": 0.41,
   "engine": "a9dfb1a6ad82f956",
   "fwd": 1,
   "seq": 43,
   "prev": "9173ad467ecc772a1bc7",
-  "h": "090eb6874c0b79b6ed7c"
+  "h": "090eb6874c0b79b6ed7c",
+  "tx": 1797395826999,
+  "bm": {
+   "e": 87.7,
+   "h": "kedaluwarsa",
+   "R": 0.039,
+   "tx": 1797395826999
+  },
+  "bi": {
+   "e": 87.7,
+   "h": "kedaluwarsa",
+   "R": -0.039,
+   "tx": 1797395826999
+  }
+ },
+ {
+  "id": "2026-12-16|Aturan Eliz|AAVE",
+  "waktu": "2026-12-16 04:59 UTC",
+  "t": 1797397147147,
+  "due": 1798001947147,
+  "agen": "Aturan Eliz",
+  "aset": "AAVE",
+  "arah": "SHORT",
+  "entry": 93.267,
+  "sl": 105.15,
+  "tp": 69.507,
+  "harga_awal": 85.81,
+  "keyakinan": "",
+  "alasan": "Wolf: breakout trendline gagal",
+  "alert": "",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "a9dfb1a6ad82f956",
+  "fwd": 1,
+  "seq": 44,
+  "prev": "090eb6874c0b79b6ed7c",
+  "h": "4ac594a93592448fe4ef"
  }
 ]
