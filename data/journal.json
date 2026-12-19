@@ -1684,5 +1684,28 @@
   "seq": 49,
   "prev": "20a55c2f146f8d54c1f7",
   "h": "425298b7f359f61cc184"
+ },
+ {
+  "id": "2026-12-19|Aturan Eliz|XRP",
+  "waktu": "2026-12-19 01:03 UTC",
+  "t": 1797642229485,
+  "due": 1798247029485,
+  "agen": "Aturan Eliz",
+  "aset": "XRP",
+  "arah": "LONG",
+  "entry": 0.7336,
+  "sl": 0.68546,
+  "tp": 0.82987,
+  "harga_awal": 0.7707,
+  "keyakinan": "",
+  "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim",
+  "alert": "",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "a9dfb1a6ad82f956",
+  "fwd": 1,
+  "seq": 50,
+  "prev": "425298b7f359f61cc184",
+  "h": "991a4dd9fc578e6bd442"
  }
 ]
