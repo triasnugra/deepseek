@@ -1707,5 +1707,28 @@
   "seq": 50,
   "prev": "425298b7f359f61cc184",
   "h": "991a4dd9fc578e6bd442"
+ },
+ {
+  "id": "2026-12-21|Aturan Eliz|SOL",
+  "waktu": "2026-12-21 04:41 UTC",
+  "t": 1797828108774,
+  "due": 1798432908774,
+  "agen": "Aturan Eliz",
+  "aset": "SOL",
+  "arah": "LONG",
+  "entry": 54.21,
+  "sl": 50.319,
+  "tp": 61.991,
+  "harga_awal": 59.49,
+  "keyakinan": "",
+  "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim",
+  "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "a9dfb1a6ad82f956",
+  "fwd": 1,
+  "seq": 51,
+  "prev": "991a4dd9fc578e6bd442",
+  "h": "3ef813fedf5bc9543bb9"
  }
 ]
