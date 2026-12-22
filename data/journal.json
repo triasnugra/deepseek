@@ -1730,5 +1730,28 @@
   "seq": 51,
   "prev": "991a4dd9fc578e6bd442",
   "h": "3ef813fedf5bc9543bb9"
+ },
+ {
+  "id": "2026-12-22|Aturan Eliz|FET",
+  "waktu": "2026-12-22 03:07 UTC",
+  "t": 1797908846982,
+  "due": 1798513646982,
+  "agen": "Aturan Eliz",
+  "aset": "FET",
+  "arah": "SHORT",
+  "entry": 0.084475,
+  "sl": 0.094964,
+  "tp": 0.063496,
+  "harga_awal": 0.079,
+  "keyakinan": "",
+  "alasan": "Wolf: breakout trendline gagal",
+  "alert": "",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "a9dfb1a6ad82f956",
+  "fwd": 1,
+  "seq": 52,
+  "prev": "3ef813fedf5bc9543bb9",
+  "h": "87f3d28835def9280c81"
  }
 ]
