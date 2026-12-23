@@ -1562,13 +1562,26 @@
   "keyakinan": "",
   "alasan": "Wolf: breakout trendline gagal",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "kedaluwarsa",
+  "R": 0.29,
   "engine": "a9dfb1a6ad82f956",
   "fwd": 1,
   "seq": 44,
   "prev": "090eb6874c0b79b6ed7c",
-  "h": "4ac594a93592448fe4ef"
+  "h": "4ac594a93592448fe4ef",
+  "tx": 1798001947147,
+  "bm": {
+   "e": 87.66,
+   "h": "kedaluwarsa",
+   "R": -0.185,
+   "tx": 1798001947147
+  },
+  "bi": {
+   "e": 87.66,
+   "h": "kedaluwarsa",
+   "R": 0.185,
+   "tx": 1798001947147
+  }
  },
  {
   "id": "2026-12-17|Aturan Eliz|NVDAB",
