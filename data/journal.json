@@ -1598,13 +1598,26 @@
   "keyakinan": "",
   "alasan": "deviasi bawah lalu recovery, sweep Monday Low lalu reclaim",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "a9dfb1a6ad82f956",
   "fwd": 1,
   "seq": 45,
   "prev": "4ac594a93592448fe4ef",
-  "h": "81dca66bc31139fa7dbb"
+  "h": "81dca66bc31139fa7dbb",
+  "tx": 1798081755757,
+  "bm": {
+   "e": 125.97,
+   "h": "kedaluwarsa",
+   "R": 1.285,
+   "tx": 1798081755757
+  },
+  "bi": {
+   "e": 125.97,
+   "h": "kedaluwarsa",
+   "R": -1.285,
+   "tx": 1798081755757
+  }
  },
  {
   "id": "2026-12-17|Aturan Eliz|AAVE",
@@ -1621,13 +1634,26 @@
   "keyakinan": "",
   "alasan": "Wolf: breakout trendline gagal",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "kedaluwarsa",
+  "R": 0.07,
   "engine": "a9dfb1a6ad82f956",
   "fwd": 1,
   "seq": 46,
   "prev": "81dca66bc31139fa7dbb",
-  "h": "3665385189a3b3dcae52"
+  "h": "3665385189a3b3dcae52",
+  "tx": 1798081755757,
+  "bm": {
+   "e": 89.32,
+   "h": "kedaluwarsa",
+   "R": -0.223,
+   "tx": 1798081755757
+  },
+  "bi": {
+   "e": 89.32,
+   "h": "kedaluwarsa",
+   "R": 0.223,
+   "tx": 1798081755757
+  }
  },
  {
   "id": "2026-12-18|Aturan Eliz|NVDAB",
