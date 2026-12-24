@@ -1766,5 +1766,28 @@
   "seq": 52,
   "prev": "3ef813fedf5bc9543bb9",
   "h": "87f3d28835def9280c81"
+ },
+ {
+  "id": "2026-12-24|Aturan Eliz|PUMP",
+  "waktu": "2026-12-24 03:03 UTC",
+  "t": 1798081382497,
+  "due": 1798686182497,
+  "agen": "Aturan Eliz",
+  "aset": "PUMP",
+  "arah": "SHORT",
+  "entry": 0.002803,
+  "sl": 0.0031247,
+  "tp": 0.0021595,
+  "harga_awal": 0.002794,
+  "keyakinan": "",
+  "alasan": "sweep Monday High lalu reclaim",
+  "alert": "Libur panjang, volume tipis. Banyak bot dan flash dump.",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "a9dfb1a6ad82f956",
+  "fwd": 1,
+  "seq": 53,
+  "prev": "87f3d28835def9280c81",
+  "h": "4ebc806b2cf497fb5afc"
  }
 ]
