@@ -1778,13 +1778,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "a9dfb1a6ad82f956",
   "fwd": 1,
   "seq": 50,
   "prev": "425298b7f359f61cc184",
-  "h": "991a4dd9fc578e6bd442"
+  "h": "991a4dd9fc578e6bd442",
+  "tx": 1798247029485,
+  "bm": {
+   "e": 0.7798,
+   "h": "kedaluwarsa",
+   "R": 0.779,
+   "tx": 1798247029485
+  },
+  "bi": {
+   "e": 0.7798,
+   "h": "kedaluwarsa",
+   "R": -0.779,
+   "tx": 1798247029485
+  }
  },
  {
   "id": "2026-12-21|Aturan Eliz|SOL",
