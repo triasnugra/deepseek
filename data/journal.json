@@ -1814,13 +1814,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "a9dfb1a6ad82f956",
   "fwd": 1,
   "seq": 51,
   "prev": "991a4dd9fc578e6bd442",
-  "h": "3ef813fedf5bc9543bb9"
+  "h": "3ef813fedf5bc9543bb9",
+  "tx": 1798432908774,
+  "bm": {
+   "e": 59.05,
+   "h": "kedaluwarsa",
+   "R": 0.085,
+   "tx": 1798432908774
+  },
+  "bi": {
+   "e": 59.05,
+   "h": "kedaluwarsa",
+   "R": -0.085,
+   "tx": 1798432908774
+  }
  },
  {
   "id": "2026-12-22|Aturan Eliz|FET",
@@ -1867,5 +1880,28 @@
   "seq": 53,
   "prev": "87f3d28835def9280c81",
   "h": "4ebc806b2cf497fb5afc"
+ },
+ {
+  "id": "2026-12-28|Aturan Eliz|PROM",
+  "waktu": "2026-12-28 05:22 UTC",
+  "t": 1798435347398,
+  "due": 1799040147398,
+  "agen": "Aturan Eliz",
+  "aset": "PROM",
+  "arah": "LONG",
+  "entry": 3.669,
+  "sl": 3.1904,
+  "tp": 4.6263,
+  "harga_awal": 4.356,
+  "keyakinan": "",
+  "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, Fib 0.75 tren naik",
+  "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "a9dfb1a6ad82f956",
+  "fwd": 1,
+  "seq": 54,
+  "prev": "4ebc806b2cf497fb5afc",
+  "h": "0e3c02dc39b0443021a7"
  }
 ]
