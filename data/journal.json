@@ -1850,13 +1850,26 @@
   "keyakinan": "",
   "alasan": "Wolf: breakout trendline gagal",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "a9dfb1a6ad82f956",
   "fwd": 1,
   "seq": 52,
   "prev": "3ef813fedf5bc9543bb9",
-  "h": "87f3d28835def9280c81"
+  "h": "87f3d28835def9280c81",
+  "tx": 1798513646982,
+  "bm": {
+   "e": 0.0811,
+   "h": "kedaluwarsa",
+   "R": 0.486,
+   "tx": 1798513646982
+  },
+  "bi": {
+   "e": 0.0811,
+   "h": "kedaluwarsa",
+   "R": -0.486,
+   "tx": 1798513646982
+  }
  },
  {
   "id": "2026-12-24|Aturan Eliz|PUMP",
