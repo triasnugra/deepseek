@@ -1916,5 +1916,28 @@
   "seq": 54,
   "prev": "4ebc806b2cf497fb5afc",
   "h": "0e3c02dc39b0443021a7"
+ },
+ {
+  "id": "2026-12-30|Aturan Eliz|AAVE",
+  "waktu": "2026-12-30 02:55 UTC",
+  "t": 1798599334689,
+  "due": 1799204134689,
+  "agen": "Aturan Eliz",
+  "aset": "AAVE",
+  "arah": "SHORT",
+  "entry": 97.28,
+  "sl": 105.77,
+  "tp": 80.294,
+  "harga_awal": 90.7,
+  "keyakinan": "",
+  "alasan": "sweep Monday High lalu reclaim",
+  "alert": "",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "a9dfb1a6ad82f956",
+  "fwd": 1,
+  "seq": 55,
+  "prev": "0e3c02dc39b0443021a7",
+  "h": "fe101a11472b06432df2"
  }
 ]
