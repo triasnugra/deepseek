@@ -1886,13 +1886,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim",
   "alert": "Libur panjang, volume tipis. Banyak bot dan flash dump.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "kedaluwarsa",
+  "R": -2.87,
   "engine": "a9dfb1a6ad82f956",
   "fwd": 1,
   "seq": 53,
   "prev": "87f3d28835def9280c81",
-  "h": "4ebc806b2cf497fb5afc"
+  "h": "4ebc806b2cf497fb5afc",
+  "tx": 1798686182497,
+  "bm": {
+   "e": 0.002749,
+   "h": "kedaluwarsa",
+   "R": -3.04,
+   "tx": 1798686182497
+  },
+  "bi": {
+   "e": 0.002749,
+   "h": "kedaluwarsa",
+   "R": 3.04,
+   "tx": 1798686182497
+  }
  },
  {
   "id": "2026-12-28|Aturan Eliz|PROM",
