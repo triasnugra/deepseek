@@ -1952,5 +1952,28 @@
   "seq": 55,
   "prev": "0e3c02dc39b0443021a7",
   "h": "fe101a11472b06432df2"
+ },
+ {
+  "id": "2027-01-02|Aturan Eliz|AAVE",
+  "waktu": "2027-01-02 03:11 UTC",
+  "t": 1798859467120,
+  "due": 1799464267120,
+  "agen": "Aturan Eliz",
+  "aset": "AAVE",
+  "arah": "SHORT",
+  "entry": 97.28,
+  "sl": 106.07,
+  "tp": 79.694,
+  "harga_awal": 92.24,
+  "keyakinan": "",
+  "alasan": "sweep Monday High lalu reclaim, Wolf: breakout trendline gagal",
+  "alert": "",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "a9dfb1a6ad82f956",
+  "fwd": 1,
+  "seq": 56,
+  "prev": "fe101a11472b06432df2",
+  "h": "2a674dfe42425957ef17"
  }
 ]
